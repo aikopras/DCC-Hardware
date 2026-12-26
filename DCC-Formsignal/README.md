@@ -19,6 +19,10 @@ The differences with the V1.0 board (July 2025), and known issues, are described
 ![Component side (V1.0)](V1.1/docs/PCB-ready.jpg "Component side (V1.0)")
 ![Motor side, with the micro stepper in its 3D printed holder (V1.0)](V1.1/docs/PCB-motor-side.jpg "Motor side, with the micro stepper in its 3D printed holder (V1.0)")
 
+The complete assembly below a signal, seen from both sides (V1.0). The motor is soldered to the 4 pads next to the slot; the wires of the signal lamp are soldered to the + and LED pads. The wire that moves the arm is fastened to the slider with a screw.
+
+<img src="V1.1/docs/Signal-with-decoder.jpg" width="500" alt="Decoder, motor and holder below a signal (V1.0)">
+
 ### Hardware ###
 - Processor: ATtiny1616, programmed via UPDI.
 - Stepper driver: A4988, for the (upper) arm. The current limit is set to approximately 0.14 A per phase, by the resistors RREF1 / RREF2 (Vref = 0.56 V) and RS1A / RS1B / RS2A / RS2B (0.5 Ohm per phase).
@@ -64,6 +68,7 @@ The holder and the slider are 3D printed. The files are in the folder [3D-print/
 | | PCB-Top.png, PCB-Bottom.png | Both sides of the PCB |
 | | PCB-3D-Top.png, PCB-3D-Bottom.png | 3D views of the PCB |
 | | PCB-ready.jpg, PCB-motor-side.jpg | Photos of the assembled board (V1.0) |
+| | Signal-with-decoder.jpg | Photo of the board and the motor below a signal (V1.0) |
 | | Microstepper.png, Microstepper-dimensions.jpg | The micro stepper motor |
 | [3D-print/V1.0](3D-print/V1.0) | | Holder and slider for the micro stepper |
 
